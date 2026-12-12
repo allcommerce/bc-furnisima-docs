@@ -1,4 +1,5 @@
 site_name: "Antique BigCommerce Theme User Guide"
+site_url: https://bc-furnisima-docs.papathemes.com/
 nav:
 - Home: index.md
 - Usage Guide: usage.md
@@ -6,7 +7,9 @@ nav:
 - FAQs: faqs.md
 - Support: support.md
 - Release Notes: changelog.md
-theme: readthedocs
+theme:
+  name: readthedocs
+  custom_dir: overrides
 use_directory_urls: false
 
 extra_css:
