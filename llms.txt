@@ -6,7 +6,7 @@ Official documentation by PapaThemes. Product page: https://papathemes.com/bigco
 
 ## Documentation
 
-- [Antique BigCommerce Theme User Guide](https://bc-furnisima-docs.papathemes.com/): This theme is developed and supported by Papathemes
+- [Furnisima BigCommerce Theme User Guide](https://bc-furnisima-docs.papathemes.com/): This theme is developed and supported by Papathemes
 - [Release Notes](https://bc-furnisima-docs.papathemes.com/changelog.html)
 - [FAQs](https://bc-furnisima-docs.papathemes.com/faqs.html): Q: On the Product page, flip the product image so that its on the left and the description on the right. (Most US sites are like this)
 - [Support](https://bc-furnisima-docs.papathemes.com/support.html): If you have any problem, don't hesistate to contact us via email contact@papathemes.com.
