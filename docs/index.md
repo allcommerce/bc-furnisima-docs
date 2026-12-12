@@ -1,4 +1,4 @@
-# Antique BigCommerce Theme User Guide
+# Furnisima BigCommerce Theme User Guide
 
 This theme is developed and supported by [Papathemes](https://papathemes.com) 
 
